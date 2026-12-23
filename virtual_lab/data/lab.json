@@ -1,0 +1,254 @@
+{
+  "profiles": {
+    "4a663235-3358-457d-ab6b-8bc32052850d": {
+      "name": "Аня",
+      "grade": 9
+    },
+    "be657671-d72e-4538-bd04-a456af22c178": {
+      "name": "Ученик",
+      "grade": 8
+    },
+    "1c70918f-2f26-4575-85b8-851ba8c6f59b": {
+      "name": "Ученик",
+      "grade": 8
+    },
+    "fbdaf1cd-e5ad-4a78-94f1-e24fe3a3f5ba": {
+      "name": "Ученик",
+      "grade": 8
+    }
+  },
+  "sessions": {
+    "4a663235-3358-457d-ab6b-8bc32052850d": {
+      "runs": [
+        {
+          "id": "cff97199-190f-473a-bc0f-7f1499bcb4ab",
+          "experimentId": "ohm",
+          "subject": "physics",
+          "title": "Закон Ома",
+          "parameters": {
+            "u": 6,
+            "r": 10
+          },
+          "result": {
+            "value": 0.6,
+            "displayValue": null,
+            "unit": "А",
+            "label": "Сила тока I",
+            "details": [
+              {
+                "label": "Мощность P",
+                "value": "3,6 Вт"
+              },
+              {
+                "label": "Сопротивление R",
+                "value": "10 Ом"
+              }
+            ],
+            "status": "Цепь замкнута. Лампа светится согласно силе тока.",
+            "tone": "success"
+          },
+          "createdAt": "2026-12-23T18:20:09.881168+00:00"
+        },
+        {
+          "id": "a64ab4f3-1106-4cd8-9474-ab85598a95d5",
+          "experimentId": "neutralization",
+          "subject": "chemistry",
+          "title": "Нейтрализация",
+          "parameters": {
+            "ca": 0.1,
+            "cb": 0.1,
+            "v": 50
+          },
+          "result": {
+            "value": 7,
+            "displayValue": null,
+            "unit": "pH",
+            "label": "Кислотность раствора",
+            "details": [
+              {
+                "label": "Индикатор",
+                "value": "Бесцветный"
+              },
+              {
+                "label": "Среда",
+                "value": "Нейтральная"
+              }
+            ],
+            "status": "Раствор нейтрализован.",
+            "tone": "success"
+          },
+          "createdAt": "2026-12-23T18:20:09.882213+00:00"
+        },
+        {
+          "id": "1009a2c0-7388-4bbd-bbad-63e260a3f3d7",
+          "experimentId": "logic-and",
+          "subject": "informatics",
+          "title": "Логический элемент И",
+          "parameters": {
+            "a": 1,
+            "b": 1
+          },
+          "result": {
+            "value": 1,
+            "displayValue": null,
+            "unit": "",
+            "label": "Результат Q",
+            "details": [
+              {
+                "label": "Вход A",
+                "value": "1"
+              },
+              {
+                "label": "Вход B",
+                "value": "1"
+              }
+            ],
+            "status": "На выходе активный сигнал.",
+            "tone": "success"
+          },
+          "createdAt": "2026-12-23T18:20:09.883167+00:00"
+        },
+        {
+          "id": "fe2900e6-3aaf-47e7-a247-15589584d02b",
+          "experimentId": "sandbox-physics",
+          "subject": "physics",
+          "title": "Конструктор · Физика",
+          "parameters": {
+            "elements": 3,
+            "connections": 2,
+            "a": 1,
+            "b": 1
+          },
+          "result": {
+            "value": 1,
+            "displayValue": "Лампа светится",
+            "unit": "",
+            "label": "Цепь работает!",
+            "details": [
+              {
+                "label": "Сообщение",
+                "value": "Батарейка, резистор и лампа соединены. Электрический ток вызывает свечение лампы."
+              },
+              {
+                "label": "Элементов",
+                "value": "3"
+              },
+              {
+                "label": "Соединений",
+                "value": "2"
+              }
+            ],
+            "status": "Батарейка, резистор и лампа соединены. Электрический ток вызывает свечение лампы.",
+            "tone": "success"
+          },
+          "createdAt": "2026-12-23T18:20:09.885867+00:00"
+        }
+      ],
+      "savedIds": [
+        "ohm"
+      ]
+    },
+    "be657671-d72e-4538-bd04-a456af22c178": {
+      "runs": [
+        {
+          "id": "49d4ca0c-1882-40be-8d65-32953c515415",
+          "experimentId": "ohm",
+          "subject": "physics",
+          "title": "Закон Ома",
+          "parameters": {
+            "u": 12,
+            "r": 10
+          },
+          "result": {
+            "value": 1.2,
+            "displayValue": null,
+            "unit": "А",
+            "label": "Сила тока I",
+            "details": [
+              {
+                "label": "Мощность P",
+                "value": "14,4 Вт"
+              },
+              {
+                "label": "Сопротивление R",
+                "value": "10 Ом"
+              }
+            ],
+            "status": "Цепь замкнута. Лампа светится согласно силе тока.",
+            "tone": "success"
+          },
+          "createdAt": "2026-12-23T18:22:48.782723+00:00"
+        }
+      ],
+      "savedIds": []
+    },
+    "1c70918f-2f26-4575-85b8-851ba8c6f59b": {
+      "runs": [
+        {
+          "id": "1c0d86d4-1744-4ed9-8aab-8153abf22a37",
+          "experimentId": "ohm",
+          "subject": "physics",
+          "title": "Закон Ома",
+          "parameters": {
+            "u": 12,
+            "r": 10
+          },
+          "result": {
+            "value": 1.2,
+            "displayValue": null,
+            "unit": "А",
+            "label": "Сила тока I",
+            "details": [
+              {
+                "label": "Мощность P",
+                "value": "14,4 Вт"
+              },
+              {
+                "label": "Сопротивление R",
+                "value": "10 Ом"
+              }
+            ],
+            "status": "Цепь замкнута. Лампа светится согласно силе тока.",
+            "tone": "success"
+          },
+          "createdAt": "2026-12-23T18:29:12.306945+00:00"
+        }
+      ],
+      "savedIds": []
+    },
+    "fbdaf1cd-e5ad-4a78-94f1-e24fe3a3f5ba": {
+      "runs": [
+        {
+          "id": "b5802085-64a8-467f-b964-b3e07b22b848",
+          "experimentId": "ohm",
+          "subject": "physics",
+          "title": "Закон Ома",
+          "parameters": {
+            "u": 12,
+            "r": 10
+          },
+          "result": {
+            "value": 1.2,
+            "displayValue": null,
+            "unit": "А",
+            "label": "Сила тока I",
+            "details": [
+              {
+                "label": "Мощность P",
+                "value": "14,4 Вт"
+              },
+              {
+                "label": "Сопротивление R",
+                "value": "10 Ом"
+              }
+            ],
+            "status": "Цепь замкнута. Лампа светится согласно силе тока.",
+            "tone": "success"
+          },
+          "createdAt": "2026-12-23T18:33:50.209603+00:00"
+        }
+      ],
+      "savedIds": []
+    }
+  }
+}
